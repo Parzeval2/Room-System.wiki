@@ -3,12 +3,16 @@ Backend - Grant and Max
 
 3 Page website
 > Schedule
+
 > Queue System
+
 > Interactive Map
 
 Rooms and schedules synced and Color coordinated 
 > Green Open
+
 > Red Closed
+
 > Maybe Yellow for one person
 
 Queueing
